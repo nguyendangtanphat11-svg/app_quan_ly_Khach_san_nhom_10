@@ -2,6 +2,7 @@
 using app_qlKhachSan.DTO;
 using System;
 using System.Data;
+using System.Drawing;
 using System.Windows.Forms;
 
 namespace app_qlKhachSan
@@ -35,7 +36,13 @@ namespace app_qlKhachSan
             this.ControlBox = false;
 
             LoadDanhSachDichVu();
+            StyleDataGridView(dgvDichVu);
+            StyleDataGridView(dgvLichSu);
 
+            StyleButton(btnSua, 107, 114, 128);
+            StyleButton(btnLuu, 75, 85, 99);
+            StyleButton(btnXoa, 156, 163, 175);
+            StyleButton(btnHuy, 209, 213, 219, false);
             KhoaThongTin();
         }
 
@@ -278,7 +285,85 @@ row.Cells["TrangThai"].Value;
                 LoadLichSuSuDung(); // reload tại đây mới đúng
             }
         }
+        void StyleDataGridView(DataGridView dgv)
+        {
+            dgv.EnableHeadersVisualStyles = false;
 
-        
+            dgv.ColumnHeadersDefaultCellStyle.BackColor =
+            Color.FromArgb(55, 65, 81);
+
+            dgv.ColumnHeadersDefaultCellStyle.ForeColor =
+            Color.White;
+
+            dgv.ColumnHeadersDefaultCellStyle.Font =
+            new Font("Segoe UI", 10F, FontStyle.Bold);
+
+            dgv.ColumnHeadersDefaultCellStyle.Alignment =
+            DataGridViewContentAlignment.MiddleCenter;
+
+            dgv.ColumnHeadersHeight = 40;
+
+            dgv.DefaultCellStyle.BackColor =
+            Color.FromArgb(249, 250, 251);
+
+            dgv.DefaultCellStyle.ForeColor =
+            Color.FromArgb(31, 41, 55);
+
+            dgv.DefaultCellStyle.Font =
+            new Font("Segoe UI", 10F);
+
+            dgv.RowTemplate.Height = 40;
+
+            dgv.AlternatingRowsDefaultCellStyle.BackColor =
+            Color.FromArgb(243, 244, 246);
+
+            dgv.DefaultCellStyle.SelectionBackColor =
+            Color.FromArgb(107, 114, 128);
+
+            dgv.DefaultCellStyle.SelectionForeColor =
+            Color.White;
+
+            dgv.GridColor =
+            Color.FromArgb(229, 231, 235);
+
+            dgv.BorderStyle = BorderStyle.None;
+
+            dgv.CellBorderStyle =
+            DataGridViewCellBorderStyle.SingleHorizontal;
+
+            dgv.AutoSizeColumnsMode =
+            DataGridViewAutoSizeColumnsMode.Fill;
+
+            dgv.SelectionMode =
+            DataGridViewSelectionMode.FullRowSelect;
+
+            dgv.MultiSelect = false;
+
+            dgv.AllowUserToAddRows = false;
+
+            dgv.AllowUserToResizeRows = false;
+
+            dgv.RowHeadersVisible = false;
+
+            dgv.BackgroundColor = Color.White;
+        }
+        void StyleButton(Guna.UI2.WinForms.Guna2Button btn,
+int r, int g, int b, bool textWhite = true)
+        {
+            btn.BorderRadius = 14;
+
+            btn.FillColor = Color.FromArgb(r, g, b);
+
+            btn.ForeColor =
+            textWhite ? Color.White : Color.Black;
+
+            btn.Font =
+            new Font("Segoe UI", 10F, FontStyle.Bold);
+
+            btn.Animated = true;
+
+            btn.ShadowDecoration.Enabled = false;
+        }
+
     }
 }

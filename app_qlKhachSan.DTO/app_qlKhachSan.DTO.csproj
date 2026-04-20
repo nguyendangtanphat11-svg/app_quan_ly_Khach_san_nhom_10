@@ -51,6 +51,7 @@
     <Compile Include="HoaDonDTO.cs" />
     <Compile Include="KhachHangDTO.cs" />
     <Compile Include="LoaiPhongDTO.cs" />
+    <Compile Include="NhanVienDTO.cs" />
     <Compile Include="PhongDTO.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
     <Compile Include="SuDungDichVuDTO.cs" />

@@ -2,6 +2,7 @@
 using app_qlKhachSan.DTO;
 using System;
 using System.Data;
+using System.Drawing;
 using System.Windows.Forms;
 
 namespace app_qlKhachSan
@@ -33,11 +34,15 @@ namespace app_qlKhachSan
 
         // ================= LOAD FORM =================
 
-        private void Form_thanh_toan_Load(
-        object sender,
-        EventArgs e)
+        private void Form_thanh_toan_Load(object sender, EventArgs e)
         {
             this.ControlBox = false;
+
+           
+            
+
+            StyleGridThanhToan(dgvDichVuDaDung);
+            StyleGridThanhToan(dgvLichSuThanhToan);
 
             LoadPhongDangO();
             LoadTatCaLichSuThanhToan();
@@ -258,5 +263,38 @@ EventArgs e)
 
             cbMaDatPhong.SelectedIndex = -1;
         }
+        
+        void StyleGridThanhToan(DataGridView dgv)
+        {
+            dgv.EnableHeadersVisualStyles = false;
+
+            dgv.ColumnHeadersDefaultCellStyle.BackColor =
+            Color.FromArgb(31, 41, 55);
+
+            dgv.ColumnHeadersDefaultCellStyle.ForeColor = Color.White;
+            dgv.ColumnHeadersDefaultCellStyle.Font =
+            new Font("Segoe UI", 10, FontStyle.Bold);
+
+            dgv.ColumnHeadersHeight = 45;
+
+            dgv.DefaultCellStyle.SelectionBackColor =
+            Color.FromArgb(59, 130, 246);
+
+            dgv.RowTemplate.Height = 40;
+
+            dgv.AlternatingRowsDefaultCellStyle.BackColor =
+            Color.FromArgb(249, 250, 251);
+
+            dgv.AutoSizeColumnsMode =
+            DataGridViewAutoSizeColumnsMode.Fill;
+
+            dgv.SelectionMode =
+            DataGridViewSelectionMode.FullRowSelect;
+
+            dgv.RowHeadersVisible = false;
+        }
+
     }
+
+
 }

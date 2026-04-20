@@ -18,7 +18,7 @@ namespace app_qlKhachSan.DTO
 
         public string SDT { get; set; }
 
-        public string TrangThai { get; set; }
+        public bool TrangThai { get; set; }
 
         public DateTime NgayTao { get; set; }
 

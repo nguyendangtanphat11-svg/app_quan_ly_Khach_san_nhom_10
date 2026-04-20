@@ -66,12 +66,12 @@ AND TrangThai = 1";
                 conn.Open();
 
                 string query = @"INSERT INTO TaiKhoan
-        VALUES(@MaTaiKhoan,@TenDangNhap,@MatKhauHash,
-        @HoTen,@SDT,@TrangThai,@NgayTao,@MaNhanVien)";
+        (TenDangNhap, MatKhauHash, HoTen, SDT, TrangThai, NgayTao, MaNhanVien)
+        VALUES
+        (@TenDangNhap, @MatKhauHash, @HoTen, @SDT, @TrangThai, @NgayTao, @MaNhanVien)";
 
                 SqlCommand cmd = new SqlCommand(query, conn);
 
-                cmd.Parameters.AddWithValue("@MaTaiKhoan", tk.MaTaiKhoan);
                 cmd.Parameters.AddWithValue("@TenDangNhap", tk.TenDangNhap);
                 cmd.Parameters.AddWithValue("@MatKhauHash", tk.MatKhauHash);
                 cmd.Parameters.AddWithValue("@HoTen", tk.HoTen);

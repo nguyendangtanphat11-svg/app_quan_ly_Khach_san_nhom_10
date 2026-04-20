@@ -32,36 +32,36 @@
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(FormHome));
             this.top = new Guna.UI2.WinForms.Guna2Panel();
             this.logo = new Guna.UI2.WinForms.Guna2HtmlLabel();
-            this.phongto = new Guna.UI2.WinForms.Guna2ControlBox();
             this.thunho = new Guna.UI2.WinForms.Guna2ControlBox();
             this.exit = new Guna.UI2.WinForms.Guna2ControlBox();
+            this.icon_menu = new Guna.UI2.WinForms.Guna2PictureBox();
             this.menu = new System.Windows.Forms.FlowLayoutPanel();
             this.panel_trangchu = new Guna.UI2.WinForms.Guna2Panel();
+            this.Button_trangchu = new Guna.UI2.WinForms.Guna2Button();
             this.panel_quanlyphong = new Guna.UI2.WinForms.Guna2Panel();
+            this.button_quanlyphong = new Guna.UI2.WinForms.Guna2Button();
             this.panel_quanlykhachhang = new Guna.UI2.WinForms.Guna2Panel();
+            this.button_quanlykhachhang = new Guna.UI2.WinForms.Guna2Button();
             this.panel_datphong = new Guna.UI2.WinForms.Guna2Panel();
+            this.button_datphong = new Guna.UI2.WinForms.Guna2Button();
             this.panel_dichvu = new Guna.UI2.WinForms.Guna2Panel();
+            this.button_dichvu = new Guna.UI2.WinForms.Guna2Button();
             this.panel_donphong = new Guna.UI2.WinForms.Guna2Panel();
+            this.button_donphong = new Guna.UI2.WinForms.Guna2Button();
             this.panel_thanhtoan = new Guna.UI2.WinForms.Guna2Panel();
+            this.button_thanhtoan = new Guna.UI2.WinForms.Guna2Button();
             this.panel_hethong = new System.Windows.Forms.FlowLayoutPanel();
             this.panel_hehong2 = new Guna.UI2.WinForms.Guna2Panel();
+            this.button_seting = new Guna.UI2.WinForms.Guna2Button();
             this.panel_taikhoan = new Guna.UI2.WinForms.Guna2Panel();
+            this.button_taikhoan = new Guna.UI2.WinForms.Guna2Button();
             this.panel_dangxuat = new Guna.UI2.WinForms.Guna2Panel();
+            this.button_dangxuat = new Guna.UI2.WinForms.Guna2Button();
             this.seeting_time = new System.Windows.Forms.Timer(this.components);
             this.menu_time = new System.Windows.Forms.Timer(this.components);
             this.kéo = new Guna.UI2.WinForms.Guna2DragControl(this.components);
-            this.Button_trangchu = new Guna.UI2.WinForms.Guna2Button();
-            this.button_quanlyphong = new Guna.UI2.WinForms.Guna2Button();
-            this.button_quanlykhachhang = new Guna.UI2.WinForms.Guna2Button();
-            this.button_datphong = new Guna.UI2.WinForms.Guna2Button();
-            this.button_dichvu = new Guna.UI2.WinForms.Guna2Button();
-            this.button_donphong = new Guna.UI2.WinForms.Guna2Button();
-            this.button_thanhtoan = new Guna.UI2.WinForms.Guna2Button();
-            this.button_seting = new Guna.UI2.WinForms.Guna2Button();
-            this.button_taikhoan = new Guna.UI2.WinForms.Guna2Button();
-            this.button_dangxuat = new Guna.UI2.WinForms.Guna2Button();
-            this.icon_menu = new Guna.UI2.WinForms.Guna2PictureBox();
             this.top.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.icon_menu)).BeginInit();
             this.menu.SuspendLayout();
             this.panel_trangchu.SuspendLayout();
             this.panel_quanlyphong.SuspendLayout();
@@ -74,14 +74,12 @@
             this.panel_hehong2.SuspendLayout();
             this.panel_taikhoan.SuspendLayout();
             this.panel_dangxuat.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.icon_menu)).BeginInit();
             this.SuspendLayout();
             // 
             // top
             // 
             this.top.BackColor = System.Drawing.Color.White;
             this.top.Controls.Add(this.logo);
-            this.top.Controls.Add(this.phongto);
             this.top.Controls.Add(this.thunho);
             this.top.Controls.Add(this.exit);
             this.top.Controls.Add(this.icon_menu);
@@ -97,26 +95,9 @@
             this.logo.Font = new System.Drawing.Font("Segoe UI", 18F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.logo.Location = new System.Drawing.Point(64, 12);
             this.logo.Name = "logo";
-            this.logo.Size = new System.Drawing.Size(150, 34);
+            this.logo.Size = new System.Drawing.Size(186, 43);
             this.logo.TabIndex = 9;
             this.logo.Text = "BLUE OCEAN";
-            // 
-            // phongto
-            // 
-            this.phongto.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.phongto.BorderColor = System.Drawing.Color.Transparent;
-            this.phongto.BorderRadius = 10;
-            this.phongto.BorderThickness = 1;
-            this.phongto.ControlBoxType = Guna.UI2.WinForms.Enums.ControlBoxType.MaximizeBox;
-            this.phongto.FillColor = System.Drawing.Color.Transparent;
-            this.phongto.ForeColor = System.Drawing.Color.Transparent;
-            this.phongto.HoverState.FillColor = System.Drawing.Color.White;
-            this.phongto.IconColor = System.Drawing.Color.Black;
-            this.phongto.Location = new System.Drawing.Point(1076, 12);
-            this.phongto.Margin = new System.Windows.Forms.Padding(4);
-            this.phongto.Name = "phongto";
-            this.phongto.Size = new System.Drawing.Size(56, 48);
-            this.phongto.TabIndex = 8;
             // 
             // thunho
             // 
@@ -129,7 +110,7 @@
             this.thunho.ForeColor = System.Drawing.Color.Transparent;
             this.thunho.HoverState.FillColor = System.Drawing.Color.White;
             this.thunho.IconColor = System.Drawing.Color.Black;
-            this.thunho.Location = new System.Drawing.Point(1012, 12);
+            this.thunho.Location = new System.Drawing.Point(1086, 12);
             this.thunho.Margin = new System.Windows.Forms.Padding(4);
             this.thunho.Name = "thunho";
             this.thunho.Size = new System.Drawing.Size(56, 48);
@@ -151,6 +132,19 @@
             this.exit.Name = "exit";
             this.exit.Size = new System.Drawing.Size(56, 48);
             this.exit.TabIndex = 6;
+            // 
+            // icon_menu
+            // 
+            this.icon_menu.FillColor = System.Drawing.Color.Transparent;
+            this.icon_menu.Image = ((System.Drawing.Image)(resources.GetObject("icon_menu.Image")));
+            this.icon_menu.ImageRotate = 0F;
+            this.icon_menu.Location = new System.Drawing.Point(0, 9);
+            this.icon_menu.Name = "icon_menu";
+            this.icon_menu.Size = new System.Drawing.Size(58, 48);
+            this.icon_menu.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.icon_menu.TabIndex = 1;
+            this.icon_menu.TabStop = false;
+            this.icon_menu.Click += new System.EventHandler(this.icon_menu_Click);
             // 
             // menu
             // 
@@ -178,105 +172,6 @@
             this.panel_trangchu.Size = new System.Drawing.Size(241, 45);
             this.panel_trangchu.TabIndex = 3;
             // 
-            // panel_quanlyphong
-            // 
-            this.panel_quanlyphong.Controls.Add(this.button_quanlyphong);
-            this.panel_quanlyphong.Location = new System.Drawing.Point(3, 54);
-            this.panel_quanlyphong.Name = "panel_quanlyphong";
-            this.panel_quanlyphong.Size = new System.Drawing.Size(241, 45);
-            this.panel_quanlyphong.TabIndex = 4;
-            // 
-            // panel_quanlykhachhang
-            // 
-            this.panel_quanlykhachhang.Controls.Add(this.button_quanlykhachhang);
-            this.panel_quanlykhachhang.Location = new System.Drawing.Point(3, 105);
-            this.panel_quanlykhachhang.Name = "panel_quanlykhachhang";
-            this.panel_quanlykhachhang.Size = new System.Drawing.Size(241, 45);
-            this.panel_quanlykhachhang.TabIndex = 5;
-            // 
-            // panel_datphong
-            // 
-            this.panel_datphong.Controls.Add(this.button_datphong);
-            this.panel_datphong.Location = new System.Drawing.Point(3, 156);
-            this.panel_datphong.Name = "panel_datphong";
-            this.panel_datphong.Size = new System.Drawing.Size(241, 45);
-            this.panel_datphong.TabIndex = 6;
-            // 
-            // panel_dichvu
-            // 
-            this.panel_dichvu.Controls.Add(this.button_dichvu);
-            this.panel_dichvu.Location = new System.Drawing.Point(3, 207);
-            this.panel_dichvu.Name = "panel_dichvu";
-            this.panel_dichvu.Size = new System.Drawing.Size(241, 45);
-            this.panel_dichvu.TabIndex = 7;
-            // 
-            // panel_donphong
-            // 
-            this.panel_donphong.Controls.Add(this.button_donphong);
-            this.panel_donphong.Location = new System.Drawing.Point(3, 258);
-            this.panel_donphong.Name = "panel_donphong";
-            this.panel_donphong.Size = new System.Drawing.Size(241, 45);
-            this.panel_donphong.TabIndex = 9;
-            // 
-            // panel_thanhtoan
-            // 
-            this.panel_thanhtoan.Controls.Add(this.button_thanhtoan);
-            this.panel_thanhtoan.Location = new System.Drawing.Point(3, 309);
-            this.panel_thanhtoan.Name = "panel_thanhtoan";
-            this.panel_thanhtoan.Size = new System.Drawing.Size(241, 45);
-            this.panel_thanhtoan.TabIndex = 8;
-            // 
-            // panel_hethong
-            // 
-            this.panel_hethong.BackColor = System.Drawing.Color.Transparent;
-            this.panel_hethong.Controls.Add(this.panel_hehong2);
-            this.panel_hethong.Controls.Add(this.panel_taikhoan);
-            this.panel_hethong.Controls.Add(this.panel_dangxuat);
-            this.panel_hethong.Location = new System.Drawing.Point(3, 360);
-            this.panel_hethong.Name = "panel_hethong";
-            this.panel_hethong.Size = new System.Drawing.Size(246, 45);
-            this.panel_hethong.TabIndex = 11;
-            // 
-            // panel_hehong2
-            // 
-            this.panel_hehong2.Controls.Add(this.button_seting);
-            this.panel_hehong2.Location = new System.Drawing.Point(3, 3);
-            this.panel_hehong2.Name = "panel_hehong2";
-            this.panel_hehong2.Size = new System.Drawing.Size(245, 45);
-            this.panel_hehong2.TabIndex = 11;
-            // 
-            // panel_taikhoan
-            // 
-            this.panel_taikhoan.Controls.Add(this.button_taikhoan);
-            this.panel_taikhoan.Location = new System.Drawing.Point(3, 54);
-            this.panel_taikhoan.Name = "panel_taikhoan";
-            this.panel_taikhoan.Size = new System.Drawing.Size(243, 45);
-            this.panel_taikhoan.TabIndex = 10;
-            // 
-            // panel_dangxuat
-            // 
-            this.panel_dangxuat.Controls.Add(this.button_dangxuat);
-            this.panel_dangxuat.Location = new System.Drawing.Point(3, 105);
-            this.panel_dangxuat.Name = "panel_dangxuat";
-            this.panel_dangxuat.Size = new System.Drawing.Size(243, 45);
-            this.panel_dangxuat.TabIndex = 12;
-            // 
-            // seeting_time
-            // 
-            this.seeting_time.Interval = 10;
-            this.seeting_time.Tick += new System.EventHandler(this.seeting_time_Tick);
-            // 
-            // menu_time
-            // 
-            this.menu_time.Interval = 10;
-            this.menu_time.Tick += new System.EventHandler(this.menu_time_Tick);
-            // 
-            // kéo
-            // 
-            this.kéo.DockIndicatorTransparencyValue = 0.6D;
-            this.kéo.TargetControl = this.top;
-            this.kéo.UseTransparentDrag = true;
-            // 
             // Button_trangchu
             // 
             this.Button_trangchu.BackColor = System.Drawing.Color.Transparent;
@@ -299,6 +194,14 @@
             this.Button_trangchu.TextOffset = new System.Drawing.Point(30, 0);
             this.Button_trangchu.Click += new System.EventHandler(this.Button_trangchu_Click);
             // 
+            // panel_quanlyphong
+            // 
+            this.panel_quanlyphong.Controls.Add(this.button_quanlyphong);
+            this.panel_quanlyphong.Location = new System.Drawing.Point(3, 54);
+            this.panel_quanlyphong.Name = "panel_quanlyphong";
+            this.panel_quanlyphong.Size = new System.Drawing.Size(241, 45);
+            this.panel_quanlyphong.TabIndex = 4;
+            // 
             // button_quanlyphong
             // 
             this.button_quanlyphong.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
@@ -319,6 +222,14 @@
             this.button_quanlyphong.TextAlign = System.Windows.Forms.HorizontalAlignment.Left;
             this.button_quanlyphong.TextOffset = new System.Drawing.Point(30, 0);
             this.button_quanlyphong.Click += new System.EventHandler(this.button_quanlyphong_Click);
+            // 
+            // panel_quanlykhachhang
+            // 
+            this.panel_quanlykhachhang.Controls.Add(this.button_quanlykhachhang);
+            this.panel_quanlykhachhang.Location = new System.Drawing.Point(3, 105);
+            this.panel_quanlykhachhang.Name = "panel_quanlykhachhang";
+            this.panel_quanlykhachhang.Size = new System.Drawing.Size(241, 45);
+            this.panel_quanlykhachhang.TabIndex = 5;
             // 
             // button_quanlykhachhang
             // 
@@ -341,6 +252,14 @@
             this.button_quanlykhachhang.TextOffset = new System.Drawing.Point(30, 0);
             this.button_quanlykhachhang.Click += new System.EventHandler(this.button_quanlykhachhang_Click);
             // 
+            // panel_datphong
+            // 
+            this.panel_datphong.Controls.Add(this.button_datphong);
+            this.panel_datphong.Location = new System.Drawing.Point(3, 156);
+            this.panel_datphong.Name = "panel_datphong";
+            this.panel_datphong.Size = new System.Drawing.Size(241, 45);
+            this.panel_datphong.TabIndex = 6;
+            // 
             // button_datphong
             // 
             this.button_datphong.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
@@ -361,6 +280,14 @@
             this.button_datphong.TextAlign = System.Windows.Forms.HorizontalAlignment.Left;
             this.button_datphong.TextOffset = new System.Drawing.Point(30, 0);
             this.button_datphong.Click += new System.EventHandler(this.button_datphong_Click);
+            // 
+            // panel_dichvu
+            // 
+            this.panel_dichvu.Controls.Add(this.button_dichvu);
+            this.panel_dichvu.Location = new System.Drawing.Point(3, 207);
+            this.panel_dichvu.Name = "panel_dichvu";
+            this.panel_dichvu.Size = new System.Drawing.Size(241, 45);
+            this.panel_dichvu.TabIndex = 7;
             // 
             // button_dichvu
             // 
@@ -383,6 +310,14 @@
             this.button_dichvu.TextOffset = new System.Drawing.Point(30, 0);
             this.button_dichvu.Click += new System.EventHandler(this.button_dichvu_Click);
             // 
+            // panel_donphong
+            // 
+            this.panel_donphong.Controls.Add(this.button_donphong);
+            this.panel_donphong.Location = new System.Drawing.Point(3, 258);
+            this.panel_donphong.Name = "panel_donphong";
+            this.panel_donphong.Size = new System.Drawing.Size(241, 45);
+            this.panel_donphong.TabIndex = 9;
+            // 
             // button_donphong
             // 
             this.button_donphong.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
@@ -403,6 +338,14 @@
             this.button_donphong.TextAlign = System.Windows.Forms.HorizontalAlignment.Left;
             this.button_donphong.TextOffset = new System.Drawing.Point(30, 0);
             this.button_donphong.Click += new System.EventHandler(this.button_donphong_Click);
+            // 
+            // panel_thanhtoan
+            // 
+            this.panel_thanhtoan.Controls.Add(this.button_thanhtoan);
+            this.panel_thanhtoan.Location = new System.Drawing.Point(3, 309);
+            this.panel_thanhtoan.Name = "panel_thanhtoan";
+            this.panel_thanhtoan.Size = new System.Drawing.Size(241, 45);
+            this.panel_thanhtoan.TabIndex = 8;
             // 
             // button_thanhtoan
             // 
@@ -425,6 +368,25 @@
             this.button_thanhtoan.TextOffset = new System.Drawing.Point(30, 0);
             this.button_thanhtoan.Click += new System.EventHandler(this.button_thanhtoan_Click);
             // 
+            // panel_hethong
+            // 
+            this.panel_hethong.BackColor = System.Drawing.Color.Transparent;
+            this.panel_hethong.Controls.Add(this.panel_hehong2);
+            this.panel_hethong.Controls.Add(this.panel_taikhoan);
+            this.panel_hethong.Controls.Add(this.panel_dangxuat);
+            this.panel_hethong.Location = new System.Drawing.Point(3, 360);
+            this.panel_hethong.Name = "panel_hethong";
+            this.panel_hethong.Size = new System.Drawing.Size(246, 45);
+            this.panel_hethong.TabIndex = 11;
+            // 
+            // panel_hehong2
+            // 
+            this.panel_hehong2.Controls.Add(this.button_seting);
+            this.panel_hehong2.Location = new System.Drawing.Point(3, 3);
+            this.panel_hehong2.Name = "panel_hehong2";
+            this.panel_hehong2.Size = new System.Drawing.Size(245, 45);
+            this.panel_hehong2.TabIndex = 11;
+            // 
             // button_seting
             // 
             this.button_seting.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
@@ -445,6 +407,14 @@
             this.button_seting.TextAlign = System.Windows.Forms.HorizontalAlignment.Left;
             this.button_seting.TextOffset = new System.Drawing.Point(30, 0);
             this.button_seting.Click += new System.EventHandler(this.button_seting_Click);
+            // 
+            // panel_taikhoan
+            // 
+            this.panel_taikhoan.Controls.Add(this.button_taikhoan);
+            this.panel_taikhoan.Location = new System.Drawing.Point(3, 54);
+            this.panel_taikhoan.Name = "panel_taikhoan";
+            this.panel_taikhoan.Size = new System.Drawing.Size(243, 45);
+            this.panel_taikhoan.TabIndex = 10;
             // 
             // button_taikhoan
             // 
@@ -467,6 +437,14 @@
             this.button_taikhoan.TextOffset = new System.Drawing.Point(30, 0);
             this.button_taikhoan.Click += new System.EventHandler(this.button_taikhoan_Click);
             // 
+            // panel_dangxuat
+            // 
+            this.panel_dangxuat.Controls.Add(this.button_dangxuat);
+            this.panel_dangxuat.Location = new System.Drawing.Point(3, 105);
+            this.panel_dangxuat.Name = "panel_dangxuat";
+            this.panel_dangxuat.Size = new System.Drawing.Size(243, 45);
+            this.panel_dangxuat.TabIndex = 12;
+            // 
             // button_dangxuat
             // 
             this.button_dangxuat.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
@@ -486,19 +464,23 @@
             this.button_dangxuat.Text = "Đăng xuất";
             this.button_dangxuat.TextAlign = System.Windows.Forms.HorizontalAlignment.Left;
             this.button_dangxuat.TextOffset = new System.Drawing.Point(30, 0);
+            this.button_dangxuat.Click += new System.EventHandler(this.button_dangxuat_Click);
             // 
-            // icon_menu
+            // seeting_time
             // 
-            this.icon_menu.FillColor = System.Drawing.Color.Transparent;
-            this.icon_menu.Image = ((System.Drawing.Image)(resources.GetObject("icon_menu.Image")));
-            this.icon_menu.ImageRotate = 0F;
-            this.icon_menu.Location = new System.Drawing.Point(0, 9);
-            this.icon_menu.Name = "icon_menu";
-            this.icon_menu.Size = new System.Drawing.Size(58, 48);
-            this.icon_menu.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.icon_menu.TabIndex = 1;
-            this.icon_menu.TabStop = false;
-            this.icon_menu.Click += new System.EventHandler(this.icon_menu_Click);
+            this.seeting_time.Interval = 10;
+            this.seeting_time.Tick += new System.EventHandler(this.seeting_time_Tick);
+            // 
+            // menu_time
+            // 
+            this.menu_time.Interval = 10;
+            this.menu_time.Tick += new System.EventHandler(this.menu_time_Tick);
+            // 
+            // kéo
+            // 
+            this.kéo.DockIndicatorTransparencyValue = 0.6D;
+            this.kéo.TargetControl = this.top;
+            this.kéo.UseTransparentDrag = true;
             // 
             // FormHome
             // 
@@ -516,6 +498,7 @@
             this.Text = "FormHome";
             this.top.ResumeLayout(false);
             this.top.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.icon_menu)).EndInit();
             this.menu.ResumeLayout(false);
             this.panel_trangchu.ResumeLayout(false);
             this.panel_quanlyphong.ResumeLayout(false);
@@ -528,7 +511,6 @@
             this.panel_hehong2.ResumeLayout(false);
             this.panel_taikhoan.ResumeLayout(false);
             this.panel_dangxuat.ResumeLayout(false);
-            ((System.ComponentModel.ISupportInitialize)(this.icon_menu)).EndInit();
             this.ResumeLayout(false);
 
         }
@@ -537,7 +519,6 @@
 
         private Guna.UI2.WinForms.Guna2Panel top;
         private Guna.UI2.WinForms.Guna2PictureBox icon_menu;
-        private Guna.UI2.WinForms.Guna2ControlBox phongto;
         private Guna.UI2.WinForms.Guna2ControlBox thunho;
         private Guna.UI2.WinForms.Guna2ControlBox exit;
         private Guna.UI2.WinForms.Guna2HtmlLabel logo;
