@@ -72,11 +72,11 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="Form1.cs">
+    <Compile Include="Form2.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Form1.Designer.cs">
-      <DependentUpon>Form1.cs</DependentUpon>
+    <Compile Include="Form2.Designer.cs">
+      <DependentUpon>Form2.cs</DependentUpon>
     </Compile>
     <Compile Include="Form_login.cs">
       <SubType>Form</SubType>
@@ -168,6 +168,12 @@
     <Compile Include="Form_Them_Loai_Phong.Designer.cs">
       <DependentUpon>Form_Them_Loai_Phong.cs</DependentUpon>
     </Compile>
+    <Compile Include="Form_them_nhan_vien.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form_them_nhan_vien.Designer.cs">
+      <DependentUpon>Form_them_nhan_vien.cs</DependentUpon>
+    </Compile>
     <Compile Include="Form_them_phu_thu.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -207,8 +213,8 @@
     <Compile Include="FormThemPhong.Designer.cs">
       <DependentUpon>FormThemPhong.cs</DependentUpon>
     </Compile>
-    <EmbeddedResource Include="Form1.resx">
-      <DependentUpon>Form1.cs</DependentUpon>
+    <EmbeddedResource Include="Form2.resx">
+      <DependentUpon>Form2.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Form_login.resx">
       <DependentUpon>Form_login.cs</DependentUpon>
@@ -254,6 +260,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="Form_Them_Loai_Phong.resx">
       <DependentUpon>Form_Them_Loai_Phong.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form_them_nhan_vien.resx">
+      <DependentUpon>Form_them_nhan_vien.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Form_them_phu_thu.resx">
       <DependentUpon>Form_them_phu_thu.cs</DependentUpon>

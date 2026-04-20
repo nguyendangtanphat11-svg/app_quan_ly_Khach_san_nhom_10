@@ -181,5 +181,10 @@ namespace app_qlKhachSan
         {
             OpenChild(new Form_tai_khoan());
         }
+
+        private void button_dangxuat_Click(object sender, EventArgs e)
+        {
+            this.Close();
+        }
     }
 }

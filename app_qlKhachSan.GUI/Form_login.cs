@@ -61,5 +61,7 @@ namespace app_qlKhachSan
 
             txtPassword.UseSystemPasswordChar = !isShowPassword;
         }
+
     }
+
 }

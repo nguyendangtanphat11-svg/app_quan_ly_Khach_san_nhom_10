@@ -54,7 +54,7 @@
             // 
             this.keo_tha.Location = new System.Drawing.Point(-1, 2);
             this.keo_tha.Name = "keo_tha";
-            this.keo_tha.Size = new System.Drawing.Size(368, 39);
+            this.keo_tha.Size = new System.Drawing.Size(513, 39);
             this.keo_tha.TabIndex = 3;
             // 
             // guna2ShadowPanel1
@@ -78,7 +78,7 @@
             this.guna2ShadowPanel1.Location = new System.Drawing.Point(12, 47);
             this.guna2ShadowPanel1.Name = "guna2ShadowPanel1";
             this.guna2ShadowPanel1.ShadowColor = System.Drawing.Color.White;
-            this.guna2ShadowPanel1.Size = new System.Drawing.Size(342, 452);
+            this.guna2ShadowPanel1.Size = new System.Drawing.Size(500, 452);
             this.guna2ShadowPanel1.TabIndex = 2;
             // 
             // txtSoNguoi
@@ -93,11 +93,12 @@
             this.txtSoNguoi.FocusedState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
             this.txtSoNguoi.Font = new System.Drawing.Font("Segoe UI", 9F);
             this.txtSoNguoi.HoverState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
-            this.txtSoNguoi.Location = new System.Drawing.Point(162, 254);
+            this.txtSoNguoi.Location = new System.Drawing.Point(231, 261);
+            this.txtSoNguoi.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.txtSoNguoi.Name = "txtSoNguoi";
             this.txtSoNguoi.PlaceholderText = "";
             this.txtSoNguoi.SelectedText = "";
-            this.txtSoNguoi.Size = new System.Drawing.Size(167, 27);
+            this.txtSoNguoi.Size = new System.Drawing.Size(250, 27);
             this.txtSoNguoi.TabIndex = 42;
             // 
             // txtGiaTheoNgay
@@ -112,11 +113,12 @@
             this.txtGiaTheoNgay.FocusedState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
             this.txtGiaTheoNgay.Font = new System.Drawing.Font("Segoe UI", 9F);
             this.txtGiaTheoNgay.HoverState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
-            this.txtGiaTheoNgay.Location = new System.Drawing.Point(162, 201);
+            this.txtGiaTheoNgay.Location = new System.Drawing.Point(231, 208);
+            this.txtGiaTheoNgay.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.txtGiaTheoNgay.Name = "txtGiaTheoNgay";
             this.txtGiaTheoNgay.PlaceholderText = "";
             this.txtGiaTheoNgay.SelectedText = "";
-            this.txtGiaTheoNgay.Size = new System.Drawing.Size(167, 27);
+            this.txtGiaTheoNgay.Size = new System.Drawing.Size(250, 27);
             this.txtGiaTheoNgay.TabIndex = 41;
             // 
             // txtGiaTheoGio
@@ -131,11 +133,12 @@
             this.txtGiaTheoGio.FocusedState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
             this.txtGiaTheoGio.Font = new System.Drawing.Font("Segoe UI", 9F);
             this.txtGiaTheoGio.HoverState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
-            this.txtGiaTheoGio.Location = new System.Drawing.Point(162, 154);
+            this.txtGiaTheoGio.Location = new System.Drawing.Point(231, 161);
+            this.txtGiaTheoGio.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.txtGiaTheoGio.Name = "txtGiaTheoGio";
             this.txtGiaTheoGio.PlaceholderText = "";
             this.txtGiaTheoGio.SelectedText = "";
-            this.txtGiaTheoGio.Size = new System.Drawing.Size(167, 27);
+            this.txtGiaTheoGio.Size = new System.Drawing.Size(250, 27);
             this.txtGiaTheoGio.TabIndex = 40;
             // 
             // txtTenLoai
@@ -150,11 +153,12 @@
             this.txtTenLoai.FocusedState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
             this.txtTenLoai.Font = new System.Drawing.Font("Segoe UI", 9F);
             this.txtTenLoai.HoverState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
-            this.txtTenLoai.Location = new System.Drawing.Point(162, 107);
+            this.txtTenLoai.Location = new System.Drawing.Point(231, 114);
+            this.txtTenLoai.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.txtTenLoai.Name = "txtTenLoai";
             this.txtTenLoai.PlaceholderText = "";
             this.txtTenLoai.SelectedText = "";
-            this.txtTenLoai.Size = new System.Drawing.Size(167, 27);
+            this.txtTenLoai.Size = new System.Drawing.Size(250, 27);
             this.txtTenLoai.TabIndex = 39;
             // 
             // txtMoTa
@@ -169,20 +173,21 @@
             this.txtMoTa.FocusedState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
             this.txtMoTa.Font = new System.Drawing.Font("Segoe UI", 9F);
             this.txtMoTa.HoverState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
-            this.txtMoTa.Location = new System.Drawing.Point(86, 296);
+            this.txtMoTa.Location = new System.Drawing.Point(155, 303);
+            this.txtMoTa.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.txtMoTa.Name = "txtMoTa";
             this.txtMoTa.PlaceholderText = "";
             this.txtMoTa.SelectedText = "";
-            this.txtMoTa.Size = new System.Drawing.Size(243, 26);
+            this.txtMoTa.Size = new System.Drawing.Size(326, 26);
             this.txtMoTa.TabIndex = 38;
             // 
             // guna2HtmlLabel3
             // 
             this.guna2HtmlLabel3.BackColor = System.Drawing.Color.Transparent;
             this.guna2HtmlLabel3.Font = new System.Drawing.Font("Segoe UI", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.guna2HtmlLabel3.Location = new System.Drawing.Point(19, 295);
+            this.guna2HtmlLabel3.Location = new System.Drawing.Point(50, 295);
             this.guna2HtmlLabel3.Name = "guna2HtmlLabel3";
-            this.guna2HtmlLabel3.Size = new System.Drawing.Size(61, 27);
+            this.guna2HtmlLabel3.Size = new System.Drawing.Size(78, 34);
             this.guna2HtmlLabel3.TabIndex = 37;
             this.guna2HtmlLabel3.Text = "Mô tả :";
             // 
@@ -190,9 +195,9 @@
             // 
             this.guna2HtmlLabel1.BackColor = System.Drawing.Color.Transparent;
             this.guna2HtmlLabel1.Font = new System.Drawing.Font("Segoe UI", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.guna2HtmlLabel1.Location = new System.Drawing.Point(21, 201);
+            this.guna2HtmlLabel1.Location = new System.Drawing.Point(50, 201);
             this.guna2HtmlLabel1.Name = "guna2HtmlLabel1";
-            this.guna2HtmlLabel1.Size = new System.Drawing.Size(129, 27);
+            this.guna2HtmlLabel1.Size = new System.Drawing.Size(164, 34);
             this.guna2HtmlLabel1.TabIndex = 36;
             this.guna2HtmlLabel1.Text = "GIá theo ngày :";
             // 
@@ -200,9 +205,9 @@
             // 
             this.guna2HtmlLabel5.BackColor = System.Drawing.Color.Transparent;
             this.guna2HtmlLabel5.Font = new System.Drawing.Font("Segoe UI", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.guna2HtmlLabel5.Location = new System.Drawing.Point(19, 254);
+            this.guna2HtmlLabel5.Location = new System.Drawing.Point(35, 254);
             this.guna2HtmlLabel5.Name = "guna2HtmlLabel5";
-            this.guna2HtmlLabel5.Size = new System.Drawing.Size(140, 27);
+            this.guna2HtmlLabel5.Size = new System.Drawing.Size(179, 34);
             this.guna2HtmlLabel5.TabIndex = 34;
             this.guna2HtmlLabel5.Text = "Số người tối đa :";
             // 
@@ -210,9 +215,9 @@
             // 
             this.guna2HtmlLabel6.BackColor = System.Drawing.Color.Transparent;
             this.guna2HtmlLabel6.Font = new System.Drawing.Font("Segoe UI", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.guna2HtmlLabel6.Location = new System.Drawing.Point(21, 154);
+            this.guna2HtmlLabel6.Location = new System.Drawing.Point(68, 154);
             this.guna2HtmlLabel6.Name = "guna2HtmlLabel6";
-            this.guna2HtmlLabel6.Size = new System.Drawing.Size(115, 27);
+            this.guna2HtmlLabel6.Size = new System.Drawing.Size(146, 34);
             this.guna2HtmlLabel6.TabIndex = 33;
             this.guna2HtmlLabel6.Text = "GIá theo giờ :";
             // 
@@ -220,9 +225,9 @@
             // 
             this.guna2HtmlLabel7.BackColor = System.Drawing.Color.Transparent;
             this.guna2HtmlLabel7.Font = new System.Drawing.Font("Segoe UI", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.guna2HtmlLabel7.Location = new System.Drawing.Point(19, 107);
+            this.guna2HtmlLabel7.Location = new System.Drawing.Point(33, 107);
             this.guna2HtmlLabel7.Name = "guna2HtmlLabel7";
-            this.guna2HtmlLabel7.Size = new System.Drawing.Size(143, 27);
+            this.guna2HtmlLabel7.Size = new System.Drawing.Size(181, 34);
             this.guna2HtmlLabel7.TabIndex = 32;
             this.guna2HtmlLabel7.Text = "Tên Loại Phòng :";
             // 
@@ -232,13 +237,13 @@
             this.btnHuy.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
             this.btnHuy.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
             this.btnHuy.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
-            this.btnHuy.FillColor = System.Drawing.Color.White;
+            this.btnHuy.FillColor = System.Drawing.Color.Silver;
             this.btnHuy.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnHuy.ForeColor = System.Drawing.Color.Black;
             this.btnHuy.HoverState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
-            this.btnHuy.Location = new System.Drawing.Point(176, 373);
+            this.btnHuy.Location = new System.Drawing.Point(279, 373);
             this.btnHuy.Name = "btnHuy";
-            this.btnHuy.Size = new System.Drawing.Size(153, 45);
+            this.btnHuy.Size = new System.Drawing.Size(191, 45);
             this.btnHuy.TabIndex = 15;
             this.btnHuy.Text = "Hủy";
             this.btnHuy.Click += new System.EventHandler(this.btnHuy_Click);
@@ -250,13 +255,13 @@
             this.btnLuu.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
             this.btnLuu.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
             this.btnLuu.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
-            this.btnLuu.FillColor = System.Drawing.Color.White;
+            this.btnLuu.FillColor = System.Drawing.Color.Silver;
             this.btnLuu.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnLuu.ForeColor = System.Drawing.Color.Black;
             this.btnLuu.HoverState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
             this.btnLuu.Location = new System.Drawing.Point(13, 373);
             this.btnLuu.Name = "btnLuu";
-            this.btnLuu.Size = new System.Drawing.Size(157, 45);
+            this.btnLuu.Size = new System.Drawing.Size(187, 45);
             this.btnLuu.TabIndex = 14;
             this.btnLuu.Text = "Lưu";
             this.btnLuu.Click += new System.EventHandler(this.btnLuu_Click);
@@ -269,16 +274,16 @@
             this.guna2ShadowPanel2.Location = new System.Drawing.Point(19, 21);
             this.guna2ShadowPanel2.Name = "guna2ShadowPanel2";
             this.guna2ShadowPanel2.ShadowColor = System.Drawing.Color.Black;
-            this.guna2ShadowPanel2.Size = new System.Drawing.Size(302, 46);
+            this.guna2ShadowPanel2.Size = new System.Drawing.Size(462, 46);
             this.guna2ShadowPanel2.TabIndex = 8;
             // 
             // label_them_phong
             // 
             this.label_them_phong.BackColor = System.Drawing.Color.Transparent;
             this.label_them_phong.Font = new System.Drawing.Font("Segoe UI", 20.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_them_phong.Location = new System.Drawing.Point(46, 4);
+            this.label_them_phong.Location = new System.Drawing.Point(99, 0);
             this.label_them_phong.Name = "label_them_phong";
-            this.label_them_phong.Size = new System.Drawing.Size(226, 39);
+            this.label_them_phong.Size = new System.Drawing.Size(280, 48);
             this.label_them_phong.TabIndex = 0;
             this.label_them_phong.Text = "Thêm Loại Phòng";
             // 
@@ -292,7 +297,7 @@
             // 
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.None;
             this.BackColor = System.Drawing.Color.Silver;
-            this.ClientSize = new System.Drawing.Size(367, 520);
+            this.ClientSize = new System.Drawing.Size(532, 520);
             this.Controls.Add(this.keo_tha);
             this.Controls.Add(this.guna2ShadowPanel1);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;

@@ -39,6 +39,7 @@ namespace app_qlKhachSan.BUS
         {
             return dal.Delete(ma);
         }
+        
     }
 
 }
